@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* Custom styles for feature inputs */
+.feature-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.feature-input label {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.feature-input input {
+  width: 100%;
+  background-color: #374151;
+  border: 1px solid #4b5563;
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  color: #ffffff;
+  font-size: 0.875rem;
+}
+
+.feature-input input:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2937;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Gradient background for cards */
+.bg-gradient-to-br {
+  background-clip: padding-box;
+}
+
+/* Animation for loading */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
